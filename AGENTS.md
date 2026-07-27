@@ -1,5 +1,15 @@
 # agent-test-env — Agents Guide
 
+## Canonical Repository
+
+Forgejo is canonical:
+
+- Repository: `https://git.langevc.com/langevc/agent-test-env`
+- Local canonical clone: `/Users/andrelange/Documents/repositories/forgejo/langevc/agent-test-env`
+- GitHub: existing public mirror
+
+Do not implement changes in the old GitHub clone.
+
 ## Language
 
 English is the REQUIRED language for ALL agent-test-env content.

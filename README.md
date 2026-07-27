@@ -1,5 +1,11 @@
 # AI Agent Testing Environment
 
+> [!NOTE]
+> **Canonical repository:** `https://git.langevc.com/langevc/agent-test-env`
+>
+> GitHub remains the existing public mirror. Development, issues and releases
+> are managed in Forgejo.
+
 [![CI](https://github.com/LangeVC/agent-test-env/actions/workflows/test.yml/badge.svg)](https://github.com/LangeVC/agent-test-env/actions/workflows/test.yml)
 [![Release](https://img.shields.io/badge/Release-v1.1.0-blue.svg)](https://github.com/LangeVC/agent-test-env/releases)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
@@ -11,7 +17,7 @@
 ## Quick Start
 
 ```bash
-git clone https://github.com/LangeVC/agent-test-env.git
+git clone https://git.langevc.com/langevc/agent-test-env.git
 cd agent-test-env
 
 # Start all agent containers
