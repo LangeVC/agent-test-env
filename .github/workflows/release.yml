@@ -17,6 +17,8 @@ env:
 jobs:
   validate-tag:
     name: "Validate release tag"
+    # GitHub-only: never runs on the Forgejo mirror side.
+    if: github.server_url == 'https://github.com'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -55,6 +57,8 @@ jobs:
   build-and-push:
     name: "Build and push ${{ matrix.framework }}"
     needs: validate-tag
+    # GitHub-only: never runs on the Forgejo mirror side.
+    if: github.server_url == 'https://github.com'
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
